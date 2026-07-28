@@ -1,0 +1,78 @@
+{
+  "psse_bin": "C:/Program Files/PTI/PSSE35/35.6/PSSPY311",
+  "max_buses": 150000,
+  "sav_file": "C:/Users/KeyurPatil/Desktop/Automation/Cases/IEEE 39 bus.sav",
+  "output_sav": "C:/Users/KeyurPatil/Desktop/Automation/Cases/ieee39_with_data_centers.sav",
+  "report_json": "C:/Users/KeyurPatil/Desktop/Automation/Cases/ieee39_with_data_centers_report.json",
+  "contingency_output_root": "C:/Users/KeyurPatil/Desktop/Automation/IEEE39_Load_Then_N1",
+  "data_center": {
+    "mw": 500.0,
+    "power_factor": 0.97
+  },
+  "pois": [
+    {
+      "bus": 2,
+      "new_bus": 200002,
+      "load_id": "1",
+      "mw": 20.0,
+      "power_factor": 0.97
+    },
+    {
+      "bus": 4,
+      "new_bus": 200004,
+      "load_id": "2",
+      "mw": 400.0,
+      "power_factor": 0.97
+    }
+  ],
+  "max_generator_distance_hops": 10,
+  "minimum_generator_distance_hops": 10,
+  "maximum_scaling_generators": 3,
+  "minimum_scaling_generators": 2,
+  "jumper_x_pu": 1e-05,
+  "redispatch_tolerance_mw": 0.25,
+  "max_redispatch_iterations": 10,
+  "contingency_center": "poi_bus",
+  "contingency_bus_radius": 5,
+  "subsystem_name_prefix": "Radius",
+  "low_voltage_limit": 0.92,
+  "high_voltage_limit": 1.05,
+  "include_line_contingencies": true,
+  "include_transformer_contingencies": true,
+  "include_generator_contingencies": true,
+  "internal_elements_only": false,
+  "monitor_boundary_elements": true,
+  "thermal_rating": "RATEA",
+  "thermal_limit_percent": 100.0,
+  "fdns_options": [
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    99,
+    0
+  ],
+  "dfax_options": [
+    0,
+    1
+  ],
+  "accc_tolerance": 0.5,
+  "accc_options": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "load_increment_mw": 10.0,
+  "maximum_test_mw": 5000.0,
+  "hosting_capacity_summary_csv": "C:/Users/KeyurPatil/Desktop/Automation/Cases/hosting_capacity_summary.csv"
+}
